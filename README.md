@@ -45,7 +45,6 @@ All other applications remain unaffected, ensuring normal functionality across y
 ## Troubleshooting
 
 If you experience any issues:
-- Ensure Windhawk is running with administrator privileges
 - Verify the mod is enabled in the Windhawk mod list
 - Try restarting Windows Explorer (or reboot your system)
 
@@ -55,4 +54,4 @@ This project is provided as-is for personal use.
 
 ---
 
-**Note:** This mod specifically targets Windows system processes. If you want to apply translucent effects to additional applications, you'll need to modify the code accordingly.
+**Note:** This mod specifically targets Windows system processes.
