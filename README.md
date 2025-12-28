@@ -4,7 +4,7 @@ A targeted solution for translucent window effects in Windows that prevents visu
 
 ## Overview
 
-This Windhawk mod applies translucent window effects exclusively to Windows system components, preventing the black boxes and disappearing text issues that occur in applications like Excel and Word when using standard translucent window mods.
+This Windhawk mod exclusively targets Windows system components to provide translucent effects without the rendering artifacts typical of other mods, such as black boxes or disappearing text in Microsoft Office; however, it requires the uninstallation of @Undisputed00x's "Translucent Windows" to ensure compatibility and stability.
 
 ### Affected Applications
 
@@ -32,7 +32,7 @@ All other applications remain unaffected, ensuring normal functionality across y
 3. **Add the Code**
    - Open the `windhawk-tran-swin-fix.txt` file
    - Copy all the code
-   - Paste it into the `mod.wh.cpp` editor window
+   - Replace the entire contents of the `mod.wh.cpp` editor window by pasting the new code over the existing text. 
 
 4. **Compile and Activate**
    - Click **"Compile mod"**
